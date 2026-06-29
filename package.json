@@ -1,0 +1,20 @@
+{
+  "name": "cooking-pit-bot",
+  "version": "0.1.0",
+  "description": "The Cooking Pit, featuring Gorgon Ramses — a co-op Discord cooking game. Deterministic economy + a Claude Haiku flavour judge, kept strictly separate.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.106.0",
+    "discord.js": "^14.26.0",
+    "dotenv": "^17.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
